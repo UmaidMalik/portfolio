@@ -120,17 +120,23 @@ export const projects: Project[] = [
     slug: "opengl-graphics-project",
     category: ["Graphics"],
     description:
-      `A real-time 3D graphics application featuring custom shaders, lighting,
-      textured geometry, camera controls, and skybox rendering.`,
-    technologies: ["C++", "OpenGL", "GLSL", "CMake"],
+      `A completed desktop and browser 3D scene with interactive letter models,
+      a playable picture cube, procedural terrain, animated grass, lighting,
+      skybox rendering, and first-person exploration.`,
+    technologies: ["C++17", "OpenGL", "GLSL", "GLFW", "CMake", "WebGL 2", "Emscripten"],
     links: [
       {
         label: "GitHub",
-        href: "",
+        href: "https://github.com/UmaidMalik/old-opengl-project-refactor",
         type: "github",
       },
+      {
+        label: "Live Demo",
+        href: "https://umaidmalik.github.io/old-opengl-project-refactor/",
+        type: "live",
+      },
     ],
-    images: ["/projects/opengl-project.webp"],
+    images: ["/projects/opengl-letter-scene.jpg"],
     status: "open source",
     featured: false,
   },
