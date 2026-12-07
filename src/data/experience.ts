@@ -45,7 +45,7 @@ export const experience: Experience[] = [
     company: "Intact Financial",
     role: "DevOps Engineer",
     startDate: "January 2025",
-    endDate: "December 2025",
+    endDate: "March 2026",
     location: "Montreal, QC",
     summary:
       "Supported and enhanced enterprise CI/CD and GitOps platforms used by internal development teams, developing Jenkins pipeline logic, Helm deployment templates, and Argo CD configurations while resolving build, deployment, and platform issues.",
